@@ -8,12 +8,12 @@
 //    hash of its contents, so a publish re-downloads only the models that actually changed.
 //  - After the game's first screen is up, the page sends 'warm' and every model not yet saved is fetched, so the
 //    second launch is fast and the whole game (later bosses too) plays offline.
-const VERSION = '20261201-071831';
+const VERSION = '20261201-173958';
 const CACHE = 'gravewired-' + VERSION;
 const MODELS_CACHE = 'gravewired-models';
 
 const CORE = ["./", "index.html", "manifest.webmanifest", "app-icon/icon-192.png", "app-icon/icon-512.png", "app-icon/icon-maskable-512.png"];
-const ASSETS = ["assets/index-DC-QR6uG.js", "assets/native-eAKgRH2t.js", "assets/main-BciCyT3w.js", "assets/web-C_set6BA.js", "assets/index-CNpTdiaZ.js", "assets/web-DswhJ2SW.js", "assets/web-pBOEtpAE.js", "assets/web-CTiKsFsE.js", "assets/server.worker-CKdtLpY_.js"];
+const ASSETS = ["assets/main-BLpyItwG.js", "assets/newmodels-_Pq5UMT8.js", "assets/main-5kZH59fD.js", "assets/modulepreload-polyfill-B5Qt9EMX.js", "assets/meshopt_decoder.module-DmDJ7nx3.js", "assets/native-B5nwWhY5.js", "assets/web-DS6uImP1.js", "assets/index-TWAtJe71.js", "assets/web-DpVRkZXP.js", "assets/web-CiVguDCx.js", "assets/web-DkIG2dgr.js", "assets/server.worker-CKdtLpY_.js"];
 /** [path, content hash] for every file under models_opt/. */
 const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["art_opt/decals_D02_atlas.webp", 'e3bc92ab07fd'],
@@ -1278,6 +1278,13 @@ const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["models_opt/props/GW_INT_lost_photo.glb", '5774b51ef65e'],
   ["models_opt/props/GW_INT_medic_station.glb", '6d1882b8889d'],
   ["models_opt/props/GW_INT_trader_cart.glb", 'b2358fc7b2d3'],
+  ["models_opt/props/GW_INT_node_empty.glb", 'ffcb5e9aee9f'],
+  ["models_opt/props/GW_INT_node_empty_B.glb", '3374a8d96377'],
+  ["models_opt/props/GW_INT_signal_flare.glb", 'fc8044c9dc8b'],
+  ["models_opt/props/GW_INT_trap_mine.glb", '941f3d42fc2d'],
+  ["models_opt/props/GW_INT_trap_tripwire.glb", 'fb082e380379'],
+  ["models_opt/props/GW_INT_valve_wheel.glb", '6f5beb016db6'],
+  ["models_opt/props/GW_INT_wall_note.glb", 'ae0be51aa565'],
   ["models_opt/weapons/PAID_P01_hellfire.glb", '3129fee90b07'],
   ["models_opt/weapons/PAID_P01_hellfire_mayhem.glb", '3faeb98a4783'],
   ["models_opt/weapons/PAID_P02_thunderjaw.glb", '57b0d90da139'],
@@ -1580,6 +1587,17 @@ const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["models_opt/world/GW_D06_vent.glb", '5d024fe86015'],
   ["models_opt/world/GW_WORLD_pressure_plate_off.glb", 'f2d1c064d948'],
   ["models_opt/world/GW_WORLD_pressure_plate_on.glb", '0343fda8f5bf'],
+  ["models_opt/world/GW_D01_rubble_pile.glb", 'ed12a5a611ec'],
+  ["models_opt/world/GW_D05_broken_panel.glb", 'e15282f9d76f'],
+  ["models_opt/world/GW_D05_metal_beam.glb", '3904dd9c8fa3'],
+  ["models_opt/world/GW_D05_wire_bundle.glb", '623c735c49f4'],
+  ["models_opt/world/GW_D06_broken_glass.glb", '061b17bf193b'],
+  ["models_opt/world/GW_D06_cable_port.glb", 'bd05518915d3'],
+  ["models_opt/world/GW_D06_canister.glb", '1187f6b273d5'],
+  ["models_opt/world/GW_D06_spill.glb", '03c8144bbe8f'],
+  ["models_opt/world/GW_WORLD_battery_carry.glb", 'a65134974dab'],
+  ["models_opt/world/GW_WORLD_camp_flag.glb", '324d9b2ace19'],
+  ["models_opt/world/GW_WORLD_camp_sign.glb", '406a2b1bc1f6'],
   ["models/anims/bd_freeze4.glb", '12aac099a6a9'],
   ["models/anims/bd_fw2.glb", '5785dd14c0a9'],
   ["models/anims/bd_fw_freeze.glb", 'abca8c97d20e'],
