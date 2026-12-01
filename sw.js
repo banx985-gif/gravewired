@@ -8,12 +8,12 @@
 //    hash of its contents, so a publish re-downloads only the models that actually changed.
 //  - After the game's first screen is up, the page sends 'warm' and every model not yet saved is fetched, so the
 //    second launch is fast and the whole game (later bosses too) plays offline.
-const VERSION = '20261201-173958';
+const VERSION = '20261201-181459';
 const CACHE = 'gravewired-' + VERSION;
 const MODELS_CACHE = 'gravewired-models';
 
 const CORE = ["./", "index.html", "manifest.webmanifest", "app-icon/icon-192.png", "app-icon/icon-512.png", "app-icon/icon-maskable-512.png"];
-const ASSETS = ["assets/main-BLpyItwG.js", "assets/newmodels-_Pq5UMT8.js", "assets/main-5kZH59fD.js", "assets/modulepreload-polyfill-B5Qt9EMX.js", "assets/meshopt_decoder.module-DmDJ7nx3.js", "assets/native-B5nwWhY5.js", "assets/web-DS6uImP1.js", "assets/index-TWAtJe71.js", "assets/web-DpVRkZXP.js", "assets/web-CiVguDCx.js", "assets/web-DkIG2dgr.js", "assets/server.worker-CKdtLpY_.js"];
+const ASSETS = ["assets/main-BAPfcYEi.js", "assets/modulepreload-polyfill-B5Qt9EMX.js", "assets/main-Cae-7uyA.js", "assets/newmodels-_Pq5UMT8.js", "assets/meshopt_decoder.module-DmDJ7nx3.js", "assets/index-BgDWBRiu.js", "assets/web-Bj8P3GCQ.js", "assets/web-Dm6flGUF.js", "assets/native-CXNITk-S.js", "assets/server.worker-CKdtLpY_.js", "assets/web-oMC82sbC.js", "assets/web-CP5cJF87.js"];
 /** [path, content hash] for every file under models_opt/. */
 const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["art_opt/decals_D02_atlas.webp", 'e3bc92ab07fd'],
@@ -1598,6 +1598,43 @@ const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["models_opt/world/GW_WORLD_battery_carry.glb", 'a65134974dab'],
   ["models_opt/world/GW_WORLD_camp_flag.glb", '324d9b2ace19'],
   ["models_opt/world/GW_WORLD_camp_sign.glb", '406a2b1bc1f6'],
+  ["models_opt/world/GW_D01_bin.glb", '8cab4b4b8b97'],
+  ["models_opt/world/GW_D01_broken_sign.glb", 'cce9fec2cfbe'],
+  ["models_opt/world/GW_D01_mailbox.glb", '36ff393a7d81'],
+  ["models_opt/world/GW_D01_parking_meter.glb", 'a87c20833ba6'],
+  ["models_opt/world/GW_D01_street_lamp.glb", 'eaaf8647086d'],
+  ["models_opt/world/GW_D01_tyre_stack.glb", '55bcb975cb3d'],
+  ["models_opt/world/GW_D02_bench.glb", '86ad2cd640a7'],
+  ["models_opt/world/GW_D02_cable_spool.glb", '5e91afb955f7'],
+  ["models_opt/world/GW_D02_platform_lamp.glb", 'a6b0724f247c'],
+  ["models_opt/world/GW_D02_signal_post.glb", '9bf9a9bb0a9f'],
+  ["models_opt/world/GW_D02_ticket_machine.glb", '1489b07a4302'],
+  ["models_opt/world/GW_D02_track_switch.glb", '3182ce4da12d'],
+  ["models_opt/world/GW_D02_warning_post.glb", 'd5cf081de4e8'],
+  ["models_opt/world/GW_D03_capacitor.glb", '07fce9e3eb93'],
+  ["models_opt/world/GW_D03_coil_pylon.glb", '742d51895544'],
+  ["models_opt/world/GW_D03_fuse_box.glb", '5aa94b717997'],
+  ["models_opt/world/GW_D03_spark_vent.glb", '253ef2b2438b'],
+  ["models_opt/world/GW_D03_switch_box.glb", '2185a29392ae'],
+  ["models_opt/world/GW_D03_tool_crate.glb", 'cea5dc4808d8'],
+  ["models_opt/world/GW_D03_warning_lamp.glb", '999d073777e0'],
+  ["models_opt/world/GW_D04_sprinkler.glb", 'e58e5eb5f746'],
+  ["models_opt/world/GW_D05_conveyor_roller.glb", '20e6fe6dacda'],
+  ["models_opt/world/GW_D05_gear_pile.glb", '284a65f60a81'],
+  ["models_opt/world/GW_D05_hook_rack.glb", 'bb161069140f'],
+  ["models_opt/world/GW_D05_magnet_block.glb", '85032570b7e2'],
+  ["models_opt/world/GW_D05_oil_drum.glb", 'e7b1f7b7b273'],
+  ["models_opt/world/GW_D05_scrap_bin.glb", 'fe4ee2464ac9'],
+  ["models_opt/world/GW_D05_scrap_cube.glb", '82cb9671d83e'],
+  ["models_opt/world/GW_D05_tool_cart.glb", '5780512dab36'],
+  ["models_opt/world/GW_D05_welding_tank.glb", 'b9369f21b5a1'],
+  ["models_opt/world/GW_D06_decontamination_nozzle.glb", '7cdff751e4c3'],
+  ["models_opt/world/GW_D06_lab_crate.glb", 'a36d23c56591'],
+  ["models_opt/world/GW_D06_lab_stool.glb", '1571da74175d'],
+  ["models_opt/world/GW_D06_laser_emitter_prop.glb", '586113c91d69'],
+  ["models_opt/world/GW_D06_sample_rack.glb", '1e6560bf0010'],
+  ["models_opt/world/GW_D06_security_camera.glb", 'ef3a5fc92c5f'],
+  ["models_opt/world/GW_D06_small_monitor.glb", 'b12308ff7bc7'],
   ["models/anims/bd_freeze4.glb", '12aac099a6a9'],
   ["models/anims/bd_fw2.glb", '5785dd14c0a9'],
   ["models/anims/bd_fw_freeze.glb", 'abca8c97d20e'],
