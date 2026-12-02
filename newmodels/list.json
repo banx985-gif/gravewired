@@ -1,6 +1,70 @@
 {
- "made": "2026-12-02T03:35:50.541Z",
+ "made": "2026-12-02T12:39:14.118Z",
  "models": [
+  {
+   "id": "GW_WORLD_reactor_open",
+   "folder": "08000_tris",
+   "order": 149,
+   "made": "2026-12-02",
+   "task": "01a23677-51d5-790c-b2b8-b3b6a6377ac0",
+   "version": "v3.1-20260211",
+   "faces": 4000,
+   "texture": "2K",
+   "credits": 30,
+   "tris": 9054,
+   "model": "models_opt/world/GW_WORLD_reactor_open.glb",
+   "ref": "newmodels/refs/GW_WORLD_reactor_open.webp",
+   "rigged": false,
+   "fix": null
+  },
+  {
+   "id": "GW_D05_gear_pile",
+   "folder": "08000_tris",
+   "order": 148,
+   "made": "2026-12-02",
+   "task": "01a23677-4c1b-75b7-9e0e-629fb56ef044",
+   "version": "v3.1-20260211",
+   "faces": 4000,
+   "texture": "2K",
+   "credits": 30,
+   "tris": 9991,
+   "model": "models_opt/world/GW_D05_gear_pile.glb",
+   "ref": "newmodels/refs/GW_D05_gear_pile.webp",
+   "rigged": false,
+   "fix": null
+  },
+  {
+   "id": "GW_D05_broken_panel",
+   "folder": "08000_tris",
+   "order": 147,
+   "made": "2026-12-02",
+   "task": "01a23677-4789-77fb-9f48-3255eccbf09f",
+   "version": "v3.1-20260211",
+   "faces": 4000,
+   "texture": "2K",
+   "credits": 30,
+   "tris": 9925,
+   "model": "models_opt/world/GW_D05_broken_panel.glb",
+   "ref": "newmodels/refs/GW_D05_broken_panel.webp",
+   "rigged": false,
+   "fix": null
+  },
+  {
+   "id": "GW_D02_platform_lamp",
+   "folder": "08000_tris",
+   "order": 146,
+   "made": "2026-12-02",
+   "task": "01a23677-4288-7c32-aa59-5cce66652bd6",
+   "version": "v3.1-20260211",
+   "faces": 4000,
+   "texture": "2K",
+   "credits": 30,
+   "tris": 9550,
+   "model": "models_opt/world/GW_D02_platform_lamp.glb",
+   "ref": "newmodels/refs/GW_D02_platform_lamp.webp",
+   "rigged": false,
+   "fix": null
+  },
   {
    "id": "E12_scavenger_B",
    "folder": "10000_tris_rigged",
@@ -386,7 +450,7 @@
    "fix": null
   },
   {
-   "id": "GW_D05_gear_pile",
+   "id": "GW_D05_gear_pile (old one, replaced)",
    "folder": "05000_tris",
    "order": 121,
    "made": "2026-12-02",
@@ -395,11 +459,11 @@
    "faces": 5000,
    "texture": "2K",
    "credits": 45,
-   "tris": 4881,
-   "model": "models_opt/world/GW_D05_gear_pile.glb",
+   "tris": 5000,
+   "model": "newmodels/old/GW_D05_gear_pile.glb",
    "ref": "newmodels/refs/GW_D05_gear_pile.webp",
    "rigged": false,
-   "fix": null
+   "fix": "Replaced in the game by the bigger remake you asked for (the old one is kept in art/source_models/tripo_auto/old_small/)."
   },
   {
    "id": "GW_D02_track_switch",
@@ -418,7 +482,7 @@
    "fix": null
   },
   {
-   "id": "GW_D02_platform_lamp",
+   "id": "GW_D02_platform_lamp (old one, replaced)",
    "folder": "05000_tris",
    "order": 119,
    "made": "2026-12-02",
@@ -427,11 +491,11 @@
    "faces": 5000,
    "texture": "2K",
    "credits": 45,
-   "tris": 4581,
-   "model": "models_opt/world/GW_D02_platform_lamp.glb",
+   "tris": 5000,
+   "model": "newmodels/old/GW_D02_platform_lamp.glb",
    "ref": "newmodels/refs/GW_D02_platform_lamp.webp",
    "rigged": false,
-   "fix": null
+   "fix": "Replaced in the game by the bigger remake you asked for (the old one is kept in art/source_models/tripo_auto/old_small/)."
   },
   {
    "id": "GW_D01_broken_sign",
@@ -466,7 +530,7 @@
    "fix": null
   },
   {
-   "id": "GW_D05_broken_panel",
+   "id": "GW_D05_broken_panel (old one, replaced)",
    "folder": "05000_tris",
    "order": 116,
    "made": "2026-12-02",
@@ -475,11 +539,11 @@
    "faces": 5000,
    "texture": "2K",
    "credits": 45,
-   "tris": 5854,
-   "model": "models_opt/world/GW_D05_broken_panel.glb",
+   "tris": 5000,
+   "model": "newmodels/old/GW_D05_broken_panel.glb",
    "ref": "newmodels/refs/GW_D05_broken_panel.webp",
    "rigged": false,
-   "fix": null
+   "fix": "Replaced in the game by the bigger remake you asked for (the old one is kept in art/source_models/tripo_auto/old_small/)."
   },
   {
    "id": "GW_D01_rubble_pile",
@@ -642,7 +706,7 @@
    "fix": null
   },
   {
-   "id": "GW_WORLD_reactor_open",
+   "id": "GW_WORLD_reactor_open (old one, replaced)",
    "folder": "05000_tris",
    "order": 105,
    "made": "2026-12-02",
@@ -651,11 +715,11 @@
    "faces": 5000,
    "texture": "2K",
    "credits": 45,
-   "tris": 4768,
-   "model": "models_opt/world/GW_WORLD_reactor_open.glb",
+   "tris": 5000,
+   "model": "newmodels/old/GW_WORLD_reactor_open.glb",
    "ref": "newmodels/refs/GW_WORLD_reactor_open.webp",
    "rigged": false,
-   "fix": null
+   "fix": "Replaced in the game by the bigger remake you asked for (the old one is kept in art/source_models/tripo_auto/old_small/)."
   },
   {
    "id": "GW_WORLD_secret_wall_rubble",
