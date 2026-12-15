@@ -8,12 +8,12 @@
 //    hash of its contents, so a publish re-downloads only the models that actually changed.
 //  - After the game's first screen is up, the page sends 'warm' and every model not yet saved is fetched, so the
 //    second launch is fast and the whole game (later bosses too) plays offline.
-const VERSION = '20261214-192904';
+const VERSION = '20261215-042138';
 const CACHE = 'gravewired-' + VERSION;
 const MODELS_CACHE = 'gravewired-models';
 
 const CORE = ["./", "index.html", "app-icon/icon-192.png", "app-icon/icon-512.png", "app-icon/icon-maskable-512.png", "manifest.webmanifest"];
-const ASSETS = ["assets/index-r7ROGuCh.js", "assets/main-8mkElrME.js", "assets/main-CSSMzWxy.js", "assets/meshopt_decoder.module-BXFGqSTT.js", "assets/modulepreload-polyfill-B5Qt9EMX.js", "assets/native-IQow-G0S.js", "assets/newmodels-Rt69fv-s.js", "assets/server.worker-BgDgDCKv.js", "assets/web-0mesLaZr.js", "assets/web-DiOIjBh-.js", "assets/web-DmBihfng.js", "assets/web-NNEOdJFB.js"];
+const ASSETS = ["assets/index-BxSx_R-R.js", "assets/main-Di35xM03.js", "assets/main-k7M-nofg.js", "assets/meshopt_decoder.module-BXFGqSTT.js", "assets/modulepreload-polyfill-B5Qt9EMX.js", "assets/native-pDUnF8w5.js", "assets/newmodels-Rt69fv-s.js", "assets/server.worker-CxpVB9u3.js", "assets/web-C73JVI2J.js", "assets/web-C85dxN4h.js", "assets/web-Cb4vd8wE.js", "assets/web-s35Tf1ez.js"];
 /** [path, content hash] for every file under models_opt/. */
 const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["art_opt/decals_D02_atlas.webp", 'e3bc92ab07fd'],
@@ -350,6 +350,7 @@ const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["art_opt/ui/event_shop_tile.webp", 'a365e56220ee'],
   ["art_opt/ui/focus_bracket.webp", 'b15406553833'],
   ["art_opt/ui/free_reward_cell.webp", '38b224ca41f3'],
+  ["art_opt/ui/goal_row.webp", 'd5d0ccf1d58b'],
   ["art_opt/ui/graffiti_splash.webp", '0d390d382fca'],
   ["art_opt/ui/health_bar_track.webp", 'a43657fadbb8'],
   ["art_opt/ui/hero_portrait_frame.webp", 'd01a45d3af50'],
@@ -374,11 +375,12 @@ const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["art_opt/ui/small_tab.webp", 'e673b53dab63'],
   ["art_opt/ui/stage_node.webp", '3732f092a52b'],
   ["art_opt/ui/star_socket.webp", '4ae5b9041675'],
+  ["art_opt/ui/tab_bar.webp", 'ef55c0c0a6bd'],
   ["art_opt/ui/toast_panel.webp", '23dde30c1764'],
   ["art_opt/ui/tooltip_panel.webp", 'dca8a24c11c7'],
   ["art_opt/ui/torn_tape_strip.webp", '2bcce19fd9a2'],
   ["art_opt/ui/xp_bar_track.webp", '48bb8a37ac88'],
-  ["art_opt/ui_icon/.done", 'b8f9661c68cf'],
+  ["art_opt/ui_icon/.done", '7dfbbe1036b5'],
   ["art_opt/ui_icon/T01.webp", '6588d2d2a61d'],
   ["art_opt/ui_icon/T02.webp", '39b9cc2a3cbe'],
   ["art_opt/ui_icon/T03.webp", 'bf04bf71f636'],
@@ -433,6 +435,7 @@ const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["art_opt/ui_icon/credits.webp", 'e3f73c53adc2'],
   ["art_opt/ui_icon/credits_licenses.webp", 'e6d11f89130a'],
   ["art_opt/ui_icon/current_sector.webp", '7b1032e92e6c'],
+  ["art_opt/ui_icon/daily_goals.webp", '105fff6b877d'],
   ["art_opt/ui_icon/debuff.webp", '439bf5a4f7c6'],
   ["art_opt/ui_icon/defence.webp", 'fd4fba062502'],
   ["art_opt/ui_icon/delete_account.webp", '2193bed7faf6'],
@@ -462,6 +465,7 @@ const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["art_opt/ui_icon/grade_S_shape.webp", '1ddd78bc2faa'],
   ["art_opt/ui_icon/help.webp", '4a0dcaecebde'],
   ["art_opt/ui_icon/hero.webp", '3a19e4b8ef0a'],
+  ["art_opt/ui_icon/home.webp", 'a080cfbccad6'],
   ["art_opt/ui_icon/information.webp", '7756225fcb6c'],
   ["art_opt/ui_icon/interact.webp", 'ad82480b80fb'],
   ["art_opt/ui_icon/invulnerable.webp", '7f15ad97454f'],
@@ -469,6 +473,7 @@ const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["art_opt/ui_icon/loadout.webp", '49d0adce6c9b'],
   ["art_opt/ui_icon/locked.webp", 'a739133e3220'],
   ["art_opt/ui_icon/loss.webp", '2d96c247da90'],
+  ["art_opt/ui_icon/mail.webp", 'c8487b967eee'],
   ["art_opt/ui_icon/marked.webp", 'cd47b6b1c154'],
   ["art_opt/ui_icon/mirror_controls.webp", 'cbf9a596b7a2'],
   ["art_opt/ui_icon/move_budget.webp", '73f2537c8229'],
@@ -572,6 +577,7 @@ const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["art_opt/ui_icon/waypoint.webp", 'bbb265fbceea'],
   ["art_opt/ui_icon/weapon_1.webp", '4d504fa05acc'],
   ["art_opt/ui_icon/weapon_2.webp", '0e22a87c52dd'],
+  ["art_opt/ui_icon/weekly_goals.webp", 'c76ff5c364f8'],
   ["art_opt/ui_icon/weekly_world.webp", 'd1f1d51ab8ae'],
   ["art_opt/ui_icon/win.webp", 'fb8ef0734bcd'],
   ["art_opt/wall/D01_mix.webp", '88b1446dd6ac'],
