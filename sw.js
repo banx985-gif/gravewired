@@ -8,12 +8,12 @@
 //    hash of its contents, so a publish re-downloads only the models that actually changed.
 //  - After the game's first screen is up, the page sends 'warm' and every model not yet saved is fetched, so the
 //    second launch is fast and the whole game (later bosses too) plays offline.
-const VERSION = '20261215-042138';
+const VERSION = '20261216-140145';
 const CACHE = 'gravewired-' + VERSION;
 const MODELS_CACHE = 'gravewired-models';
 
 const CORE = ["./", "index.html", "app-icon/icon-192.png", "app-icon/icon-512.png", "app-icon/icon-maskable-512.png", "manifest.webmanifest"];
-const ASSETS = ["assets/index-BxSx_R-R.js", "assets/main-Di35xM03.js", "assets/main-k7M-nofg.js", "assets/meshopt_decoder.module-BXFGqSTT.js", "assets/modulepreload-polyfill-B5Qt9EMX.js", "assets/native-pDUnF8w5.js", "assets/newmodels-Rt69fv-s.js", "assets/server.worker-CxpVB9u3.js", "assets/web-C73JVI2J.js", "assets/web-C85dxN4h.js", "assets/web-Cb4vd8wE.js", "assets/web-s35Tf1ez.js"];
+const ASSETS = ["assets/index-BIFU-opm.js", "assets/main-CJifbioG.js", "assets/main-i2TJbIwl.js", "assets/meshopt_decoder.module-Bi13OTnE.js", "assets/modulepreload-polyfill-B5Qt9EMX.js", "assets/native-CkJt_pwH.js", "assets/newmodels-BANdL_zG.js", "assets/server.worker-D1BaAGEq.js", "assets/web-BEYq3Ha8.js", "assets/web-Crer6uk0.js", "assets/web-D5KoZyqv.js", "assets/web-RN3K4dTB.js"];
 /** [path, content hash] for every file under models_opt/. */
 const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["art_opt/decals_D02_atlas.webp", 'e3bc92ab07fd'],
@@ -380,7 +380,7 @@ const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["art_opt/ui/tooltip_panel.webp", 'dca8a24c11c7'],
   ["art_opt/ui/torn_tape_strip.webp", '2bcce19fd9a2'],
   ["art_opt/ui/xp_bar_track.webp", '48bb8a37ac88'],
-  ["art_opt/ui_icon/.done", '7dfbbe1036b5'],
+  ["art_opt/ui_icon/.done", '6420d7420046'],
   ["art_opt/ui_icon/T01.webp", '6588d2d2a61d'],
   ["art_opt/ui_icon/T02.webp", '39b9cc2a3cbe'],
   ["art_opt/ui_icon/T03.webp", 'bf04bf71f636'],
@@ -457,6 +457,10 @@ const MODELS = [["art_opt/decals_D01_atlas.webp", '8fd5edf2bc59'],
   ["art_opt/ui_icon/gadget_action.webp", '29b23f3aec9a'],
   ["art_opt/ui_icon/gems.webp", '7a93b569e735'],
   ["art_opt/ui_icon/gloves.webp", '98312b4c21d0'],
+  ["art_opt/ui_icon/goal_chest_big.webp", 'c39294de8da0'],
+  ["art_opt/ui_icon/goal_chest_medium.webp", '39dcb41c4aa7'],
+  ["art_opt/ui_icon/goal_chest_open.webp", 'c7fe130abb1f'],
+  ["art_opt/ui_icon/goal_chest_small.webp", '2159d6c7a0e7'],
   ["art_opt/ui_icon/gold.webp", 'a3fd05366fc3'],
   ["art_opt/ui_icon/grade_A_shape.webp", '2a965bc333bd'],
   ["art_opt/ui_icon/grade_B_shape.webp", 'ab55e7920017'],
