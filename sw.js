@@ -8,12 +8,12 @@
 //    hash of its contents, so a publish re-downloads only the models that actually changed.
 //  - After the game's first screen is up, the page sends 'warm' and every model not yet saved is fetched, so the
 //    second launch is fast and the whole game (later bosses too) plays offline.
-const VERSION = '20261219-134640';
+const VERSION = '20261223-133148';
 const CACHE = 'gravewired-' + VERSION;
 const MODELS_CACHE = 'gravewired-models';
 
 const CORE = ["./", "index.html", "manifest.webmanifest", "app-icon/icon-192.png", "app-icon/icon-512.png", "app-icon/icon-maskable-512.png"];
-const ASSETS = ["assets/main-CQHIClsR.js", "assets/newmodels-B62E9EjH.js", "assets/main-nrp1I5CX.js", "assets/modulepreload-polyfill-B5Qt9EMX.js", "assets/native-8hPbUgd5.js", "assets/index-CC4B2Xvj.js", "assets/meshopt_decoder.module-p3F2-H14.js", "assets/web-Bkn8eNzF.js", "assets/web-CY3CA4i3.js", "assets/web-DRAsorkO.js", "assets/server.worker-DWU9HurJ.js", "assets/web-sJI_Ydby.js"];
+const ASSETS = ["assets/main-D838zU5Y.js", "assets/newmodels-B62E9EjH.js", "assets/modulepreload-polyfill-B5Qt9EMX.js", "assets/main-DAxoBCx1.js", "assets/meshopt_decoder.module-p3F2-H14.js", "assets/native-Ceh0a5xb.js", "assets/web-D-yBMp7t.js", "assets/index-1zrfhCmb.js", "assets/web-DsfGGGlX.js", "assets/web-CkcRZBDF.js", "assets/server.worker-Bj2WpaMS.js", "assets/web-BnDck7EK.js"];
 /** [path, content hash] for every file under models_opt/. */
 const MODELS = [["audio/music/boss_block.ogg", '2a9ebaf548b7'],
   ["audio/music/dubwired.ogg", '386460203469'],
